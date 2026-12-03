@@ -1,0 +1,10 @@
+transformers>=4.40
+datasets>=2.19
+torch>=2.2
+scikit-learn>=1.4
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+pyshark>=0.6
+scapy>=2.5
+accelerate>=0.30

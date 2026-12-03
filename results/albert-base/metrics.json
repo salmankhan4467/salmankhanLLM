@@ -1,0 +1,14 @@
+{
+    "model": "albert-base-v2",
+    "accuracy": 0.9954798838004868,
+    "precision_macro": 0.9854067446589997,
+    "recall_macro": 0.9909156993754271,
+    "f1_macro": 0.9878966686383029,
+    "precision_weighted": 0.9958593383751296,
+    "recall_weighted": 0.9954798838004868,
+    "f1_weighted": 0.9955860098826866,
+    "precision_micro": 0.9954798838004868,
+    "recall_micro": 0.9954798838004868,
+    "f1_micro": 0.9954798838004868,
+    "test_samples": 178314
+}

@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+title: >-
+  ETHAD: evaluating compact transformer encoders for hybrid malware and network
+  intrusion detection on resource-constrained systems
+message: If you use this code or the results, please cite this work and the two source datasets.
+type: software
+authors:
+  - given-names: Salman
+    family-names: Khan
+    affiliation: Faculty of Computing, Riphah International University, Islamabad, Pakistan
+  - given-names: Mansoor
+    family-names: Alam
+    affiliation: Faculty of Computing, Riphah International University, Islamabad, Pakistan
+  - given-names: Muhammad Muheet
+    family-names: Khan
+    affiliation: National University of Sciences and Technology, Islamabad, Pakistan
+license: MIT
+repository-code: 'https://github.com/USERNAME/ethad'
+abstract: >-
+  Five pretrained transformer encoders are fine-tuned under one identical protocol on a
+  single 39-class dataset that merges malware analysis reports with network traffic
+  records. TinyBERT at 14.4M parameters reaches the highest accuracy at 0.99780 and
+  DistilBERT the highest macro-F1 at 0.9953, both exceeding an uncompressed BERT-base
+  baseline. MiniLM-L12 reaches 99.23 per cent accuracy while scoring zero F1 on seven
+  malware families, a failure that neither accuracy nor a loss curve expresses.
+keywords:
+  - intrusion detection
+  - malware classification
+  - transformer encoders
+  - knowledge distillation
+  - class imbalance
+references:
+  - type: data
+    title: 'AU-PEMal-2025: a multiclass portable executable malware dataset'
+    authors:
+      - given-names: Amjad
+        family-names: Hussain
+    doi: 10.5281/zenodo.16924564
+    year: 2025
+  - type: data
+    title: >-
+      Edge-IIoTset: a new comprehensive realistic cyber security dataset of IoT and IIoT
+      applications for centralized and federated learning
+    authors:
+      - given-names: Mohamed Amine
+        family-names: Ferrag
+      - given-names: Othmane
+        family-names: Friha
+      - given-names: Djallel
+        family-names: Hamouda
+      - given-names: Leandros
+        family-names: Maglaras
+      - given-names: Helge
+        family-names: Janicke
+    doi: 10.21227/mbc1-1h68
+    year: 2022

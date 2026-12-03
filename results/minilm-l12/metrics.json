@@ -1,0 +1,19 @@
+{
+    "model_name": "MiniLM-L12-H384",
+    "model_directory": "C:\\Users\\Server-PC\\Desktop\\LLM\\minilm-l12-cybersecurity",
+    "total_parameters": 33375015,
+    "trainable_parameters": 33375015,
+    "num_classes": 39,
+    "test_samples": 178314,
+    "max_length": 512,
+    "accuracy": 0.9923225321623652,
+    "precision_macro": 0.7343954589814312,
+    "recall_macro": 0.7548201578134235,
+    "f1_macro": 0.7064822220355743,
+    "precision_weighted": 0.9945493642032244,
+    "recall_weighted": 0.9923225321623652,
+    "f1_weighted": 0.9922041800967287,
+    "precision_micro": 0.9923225321623652,
+    "recall_micro": 0.9923225321623652,
+    "f1_micro": 0.9923225321623652
+}

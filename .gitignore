@@ -1,0 +1,33 @@
+# data and weights live in an archive, not here
+datasets/
+*.csv.gz
+train.csv
+validation.csv
+test.csv
+cybersecurity_text*.csv
+*-cybersecurity/
+checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+# latex build
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# os
+Thumbs.db
+.DS_Store
+~$*
