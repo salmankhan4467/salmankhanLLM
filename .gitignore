@@ -1,10 +1,14 @@
-# data and weights live in an archive, not here
-datasets/
-*.csv.gz
-train.csv
-validation.csv
-test.csv
-cybersecurity_text*.csv
+# Raw source captures and derivable intermediates: too large for GitHub.
+# See data/README.md for what is here and what is not.
+/datasets/
+/train.csv
+/validation.csv
+/test.csv
+/cybersecurity_text*.csv
+network_text.csv
+*_normal_traffic.csv
+
+# model weights live on the Hugging Face Hub
 *-cybersecurity/
 checkpoint-*/
 *.safetensors
