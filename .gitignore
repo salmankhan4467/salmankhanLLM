@@ -35,3 +35,6 @@ venv/
 Thumbs.db
 .DS_Store
 ~$*
+
+# local notes and the unpublished preprint
+/docs/
