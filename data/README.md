@@ -29,8 +29,11 @@ or unpack the lot with `gunzip -r data/`.
 | `clean_dataset_distribution.csv` | 39 | 4 KB | 4 KB |
 
 All nine network **attack** classes are here, the complete malware collection is here, and
-the three splits the paper reports on are here. The splits carry the `(text, domain, label)`
-schema described in `docs/DATASET_WORKED_EXAMPLE.md`.
+the three splits the paper reports on are here. The splits carry a `(text, domain, label)` schema:
+`text` holds the serialised record, `domain` records which collection it came from,
+and `label` holds one of the 39 class names. `domain` is present in the file but is
+never given to the model; it exists so the split can be stratified on the joint
+domain and label key, and so per-domain error rates can be recovered afterwards.
 
 ## What is not here, and why
 
@@ -52,8 +55,7 @@ their absence.
 The three normal-traffic captures are **source data** and are genuinely missing. They hold
 1,937,276 of the 2,163,977 network records — the Normal_HTTP, Normal_RTP and Normal_UDP
 classes. Without them the splits in `splits/` can be used directly, but the pipeline cannot
-be re-run end to end from this repository alone. They belong in a Zenodo deposit; see
-`docs/PUBLISHING.md`.
+be re-run end to end from this repository alone. They belong in a Zenodo deposit, which allows 50 GB per record and issues a DOI.
 
 ## Licensing
 

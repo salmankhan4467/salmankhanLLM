@@ -37,7 +37,7 @@ scripts/     dataset construction, cleaning, splitting, training and prediction
 results/     per-model evaluation output: metrics, classification reports,
              confusion matrices, test-set class distributions
 figures/     figures from the paper
-docs/        the preprint and a worked example of one record through the pipeline
+data/        the datasets, gzipped; see data/README.md
 ```
 
 Everything here is small and plain text. The datasets and the trained model weights are
@@ -89,6 +89,14 @@ permission. Before publishing the LLM-PCAP-Network rendering anywhere, confirm w
 dataset's lead author that redistributing a derivative is acceptable and under what terms.
 Until that is settled, this repository ships the code that rebuilds it rather than the data
 itself.
+
+## Depositing the rest
+
+The three normal-traffic captures (4.6 GB) and the trained checkpoints (6.7 GB) are
+too large for GitHub. Zenodo takes 50 GB per record and issues a DOI, which is what
+the paper's data availability statement should cite; the Hugging Face Hub suits the
+weights. Reserve the Zenodo DOI now if you like — the record can stay closed until
+the paper is accepted.
 
 ## Citation
 
