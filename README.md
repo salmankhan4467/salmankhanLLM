@@ -37,7 +37,7 @@ scripts/     dataset construction, cleaning, splitting, training and prediction
 results/     per-model evaluation output: metrics, classification reports,
              confusion matrices, test-set class distributions
 figures/     figures from the paper
-data/        the datasets, gzipped; see data/README.md
+data/        the malware collection, gzipped; see data/README.md
 ```
 
 Everything here is small and plain text. The datasets and the trained model weights are

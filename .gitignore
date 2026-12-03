@@ -38,3 +38,7 @@ Thumbs.db
 
 # local notes and the unpublished preprint
 /docs/
+
+# Edge-IIoTset derivatives: held back until redistribution terms are confirmed
+/data/network/
+/data/splits/
