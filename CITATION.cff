@@ -15,7 +15,7 @@ authors:
     family-names: Khan
     affiliation: National University of Sciences and Technology, Islamabad, Pakistan
 license: MIT
-repository-code: 'https://github.com/USERNAME/ethad'
+repository-code: 'https://github.com/salmankhan4467/salmankhanLMM'
 abstract: >-
   Five pretrained transformer encoders are fine-tuned under one identical protocol on a
   single 39-class dataset that merges malware analysis reports with network traffic
