@@ -1,0 +1,45 @@
+{
+  "title": "LLM-PCAP-Malware and LLM-PCAP-Network: text renderings of portable executable analysis reports and network packet captures for language-model intrusion detection",
+  "upload_type": "dataset",
+  "description": "<p>Two collections rendered as plain text, one record per line, so that a transformer encoder can read them directly. They are combined into a single 39-class dataset used in the ETHAD study.</p><p><strong>LLM-PCAP-Malware</strong> renders the AU-PEMal-2025 portable executable analysis output as text: 21,752 records across 26 malware families plus a Benign class, giving 27 classes. Each record lists file and executable type, machine type, entry point, image base, section virtual sizes and addresses, registry and network activity counts, process and file verdicts, library and interface call counts, and the class, category and family strings returned by the analysis tool.</p><p><strong>LLM-PCAP-Network</strong> renders Edge-IIoTset packet captures as text with feature extraction across the network, transport and application layers: 2,163,977 records covering nine attack types (DDoS_HTTP_Flood, SQL_Injection, Uploading, Port_Scanning, XSS_Attack, Backdoor, Ransomware, OS_Fingerprinting, MITM_ARP_DNS) and three normal traffic types (Normal_HTTP, Normal_RTP, Normal_UDP), giving 12 classes.</p><p><strong>Combined.</strong> The two are merged on a shared (text, domain, label) schema. Cleaning removes 402,595 exact duplicate records, 18.4 per cent of the 2,185,729 merged rows, before any split is taken, leaving 1,783,134 unique records across 39 classes. The stratified 80:10:10 split used in the paper is included: 1,426,507 training, 178,313 validation and 178,314 test records. The domain field is present in the files but is withheld from the model at inference.</p><p>Code that rebuilds these renderings from the source collections is at the repository linked below.</p>",
+  "creators": [
+    {
+      "name": "Khan, Salman",
+      "affiliation": "Faculty of Computing, Riphah International University, Islamabad, Pakistan"
+    },
+    {
+      "name": "Alam, Mansoor",
+      "affiliation": "Faculty of Computing, Riphah International University, Islamabad, Pakistan"
+    },
+    {
+      "name": "Khan, Muhammad Muheet",
+      "affiliation": "National University of Sciences and Technology, Islamabad, Pakistan"
+    }
+  ],
+  "keywords": [
+    "intrusion detection",
+    "malware classification",
+    "transformer encoders",
+    "network traffic",
+    "portable executable analysis",
+    "class imbalance",
+    "text-rendered security data"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.16924564",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.21227/mbc1-1h68",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Derived from AU-PEMal-2025 (Hussain, 2025, CC BY 4.0 / MIT) and Edge-IIoTset (Ferrag et al., 2022). Edge-IIoTset is free for academic research; its terms reserve commercial use to the dataset authors' permission. Confirm redistribution terms with the Edge-IIoTset authors before publishing this record openly, and adjust the licence and access_right fields above to match whatever they agree."
+}
